@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon</title>
+
+    <style>
+        .son {
+            background-color: steelblue;
+            color: #fff;
+            padding: 1px 0 1px 0;
+            position: absolute;
+            margin-top: 50px;
+            top:6000px;
+            width: 100%;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        body {
+            background-color: rgb(148, 239, 255);
+            margin: 0;
+            padding: 0;
+        }
+
+        #menum {
+            padding: 0;
+            margin-top: -4px;
+            margin-left: 1px;
+        }
+
+        #menum ul {
+            list-style: none;
+            /* başındaki noktalar gitti */
+            padding: 0;
+            margin: 0;
+        }
+
+        #menum li {
+            float: left;
+            position: relative;
+            width: 475px;
+        }
+
+        #menum li ul {
+            display: none;
+            left: 0;
+            position: absolute;
+            top: 25px;
+        }
+
+        #menum ul li a {
+            background: rgb(166, 238, 57);
+            border-color: rgb(166, 238, 57);
+            border-style: solid;
+            border-width: 1px;
+            color: darkgreen;
+            display: block;
+            font: bold 12px Arial, Helvetica, Sans-serif;
+            margin: 0;
+            padding: 2px 3px;
+            text-decoration: none;
+            line-height: 40px;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        #menum ul li a:hover {
+            background-color: white;
+            color: green;
+        }
+
+        #menum li:hover ul {
+            display: block;
+            padding-top: 20px;
+        }
+
+        #pikacu {
+            width: 350px;
+            height: 80px;
+            margin-left: 460px;
+            margin-top: 100px;
+        }
+
+
+        #resim {
+            float: left;
+            width: 320px;
+            height: 170px;
+            background-color: aliceblue;
+            border-radius: 20px;
+            margin: 10px;
+        }
+
+        #duyuru {
+            background-color: white;
+            float: left;
+            width: 300px;
+            height: 700px;
+            margin-left:90px;
+            margin-top: 70px;
+        }
+
+        .a {
+            margin: 15px 0 5px 30px;
+            padding-left: -20px;
+            padding-top:10px;
+            list-style: none;
+            position: relative;
+            font-size: 25px;
+            text-decoration: none;
+        }
+
+        a {
+            text-decoration: none;
+            color: dodgerblue;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        li a:hover {
+            color: steelblue;
+        }
+
+
+        #ortakdiv {
+            float: left;
+            width: 1020px;
+            height: 550px;
+            border-radius: 20px;
+            margin-left: 580px;
+            margin-top: -700px;
+        }
+        #resim{
+            float: left;
+            width: 1000px;
+            height:230px;
+            background-color: aliceblue;
+            border-radius: 20px;
+        }
+        #yazi{
+            text-align: center;
+            word-spacing: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <img style="width:100%;height:255px;" src="banner.jpg">
+    <div id="menum">
+        <ul>
+            <li><a href="cartoon.html">Anasayfa</a></li>
+            <li><a href="cn.html">Kanallar</a></li>
+            <li><a href="#">Çizgi Filmler</a>
+                <ul>
+                    <li><a href="hikayeler.html">Hikayeler</a></li>
+                    <li><a href="karakterler.html">Karakterler</a></li>
+                    
+                </ul>
+            </li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        </ul>
+    </div>
+
+    <div id="duyuru">
+        <li class="a" style="padding-top:15px;"><a href="hikayeler.html">Sürekli Dizi</a></li>
+
+        <li class="a"><a href="#modul1">Gumball</a></li>
+
+        <li class="a"><a href="#modul2">Adventure Time</a></li>
+
+        <li class="a"><a href="#modul3">Esrarengiz Kasaba</a></li>
+
+        <li class="a"><a href="#modul4">Kral Şakir</a></li>
+
+        <li class="a"><a href="#modul5">Teen Titans GO</a></li>
+
+        <li class="a"><a href="#modul6">Cesur Korkak Köpek</a></li>
+
+        <li class="a"><a href="#modul7">Keloğlan</a></li>
+
+        <li class="a"><a href="#modul8">Taş Devri</a></li>
+
+        <li class="a"><a href="#modul9">Ninja Kaplumbağalar</a></li>
+
+        <li class="a"><a href="#modul10">Scooby Doo</a></li>
+
+        <li class="a"><a href="#modul11">Ben 10</a></li>
+    </div>
+
+
+
+        <div id="ortakdiv">
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="sureklidizibanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Regular Show"</span></a><br>
+                    Mordecai ve Rigby adlı iki tembel park görevlisinin sıradışı maceralarını konu edinen bir çizgi dizidir. Bu çılgın ikili, parktaki görevlerini genellikle işten kaçınarak ve komik olaylara karışarak yerine getirirler. Ancak, bu basit işlerin arkasında sıra dışı ve fantastik olaylar gizlidir.
+                    
+                    Mordecai, bir mavi jay, ve Rigby, bir rakundur. İkisi, park müdürü Pops, Skips, Benson ve Muscle Man gibi diğer çalışanlarla etkileşimde bulunur. Her bölüm, onların karşılaştığı farklı bir macerayı ve olayları ele alır. Bu maceralar arasında uzaylı istilaları, zaman döngüleri ve doğaüstü varlıkların görünümleri gibi bir dizi absürt olay yer alır.
+                    
+                    Dizi, sıradan gibi görünen günlük yaşam olaylarını fantastik ve komik bir şekilde ele alarak izleyiciye eğlenceli bir deneyim sunar. Mordecai ve Rigby'nin arkadaşlığı, dizinin merkezinde yer alır ve onların maceraları, dostluklarını güçlendirir.
+                    
+                    "Regular Show," absürt mizahı, renkli karakterleri ve beklenmedik olaylarıyla izleyicilere eğlenceli ve ilginç bir dünya sunar. Her bölüm, izleyiciyi gülümsetirken aynı zamanda fantastik bir kaçış sunar.
+                </p>
+            </div>
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="gumballbanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul1"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Gumball"</span></section></a>
+                    Darwin adında bir balığın ve Gumball Watterson adındaki mavi bir kedinin maceralarını anlatan bir çizgi dizidir. Elmore Kasabası'nda yaşayan bu karakterler, sıradan gibi görünen ama aslında oldukça tuhaf ve komik olaylarla dolu bir dünyada yaşarlar. Gumball, genellikle başının derde girmesine neden olan bir dizi aptalca karar alırken, Darwin ona sadık bir şekilde eşlik eder ve onu destekler.
+
+                    Dizi, Gumball ve Darwin'in okulda, ailede ve çevrede karşılaştıkları çeşitli karakterlerle etkileşimlerini ve maceralarını konu alır. Gumball'un küçük kız kardeşi Anais, onun çılgınlıklarını dengeleyen zeki ve sorumlu bir karakterdir. Anne Nicole ve baba Richard, sıradan aile yaşamının güçlükleriyle başa çıkmaya çalışırken çoğu zaman çocuklarının tuhaflıklarıyla boğuşurlar.
+                                    
+                    Elmore Kasabası, normal görünen ancak gerçekte oldukça absürt ve fantastik olayların yaşandığı bir yerdir. Gumball ve Darwin, bu tuhaf dünyada bir dizi macera ve komik olayla karşılaşırlar. Her bölüm, izleyicilere eğlenceli ve bazen de düşündürücü bir hikaye sunar.
+                                    
+                    "Gumball," renkli ve çeşitli karakterleri, sıra dışı mizahı ve beklenmedik olaylarıyla izleyicilere benzersiz bir çizgi dizi deneyimi sunar. Her bölüm, izleyicileri güldürürken aynı zamanda dostluk, aile ve yaşamın anlamı gibi temalara da değinir.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="adventuretimebanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul2"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Adventure Time"</span></section></a>
+                    Finn adında genç bir insan ve en yakın arkadaşı Jake adında bir köpeğin Ooo adındaki post-apokaliptik bir dünyada yaşadığı fantastik maceraları konu edinen bir çizgi dizidir. Finn ve Jake; prensesler, büyücüler, canavarlar ve diğer fantastik yaratıklarla dolu bu renkli dünyada birlikte birçok macera yaşarlar.
+
+                    Finn, cesur ve iyimser bir kahraman olarak tanımlanırken, Jake ise esneklik ve durgunluğuyla bilinir. İkili, Ooo'daki çeşitli krallıkları dolaşırken, karşılarına çıkan zorlukları aşmak için birlikte çalışırlar. Bu maceralar sırasında, dostluklarına, sadakatlerine ve hayatta önemli değerlere vurgu yapılır.
+
+                    Dizi, her bölümünde farklı bir macerayı ve temayı ele alır. Finn ve Jake, Gumbaldia'dan Vampir Krallığı'na kadar çeşitli yerlere seyahat ederken, izleyicilere dostluk, aile, sevgi ve bağlılık gibi önemli yaşam dersleri sunarlar.
+
+                    "Adventure Time," absürt mizahı, derin karakter gelişimi ve beklenmedik olaylarıyla izleyicilere eğlenceli ve etkileyici bir dünya sunar. Dizi, çocuklar için eğlenceli olmasının yanı sıra yetişkinler için de derin anlamlar taşır. Her bölüm, izleyicileri hem güldürürken hem de düşündürürken, fantastik bir maceraya davet eder ve hayal gücünün sınırlarını zorlar.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="esrarengizkasababanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul3"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Esrarengiz Kasaba"</span></section></a>
+                     Gravity Falls adındaki küçük bir kasabada geçen bir çizgi dizidir. İki kardeş, Dipper ve Mabel Pines, yaz tatillerini burada geçirmek için amcaları Stan'in yanına gelirler. Ancak, kasaba sıradan gibi görünse de, çevresinde gizemli olaylar dönmektedir.
+
+                    Dipper ve Mabel, kasabanın derinliklerinde gizemli bir kitap keşfederler ve bu kitap, kasabanın sırlarını açığa çıkarmak için bir kılavuz görevi görür. Kasabanın tuhaf sakinleri arasında, Mabel'a aşık olan şeker kamışı satıcısı Gideon, tekinsiz ajanlar ve gizemli bir amca da bulunur. Dipper ve Mabel, kasabanın gizemlerini çözmek ve amcalarını da dahil olmak üzere herkesi korumak için birlikte çalışırlar.
+                                    
+                    Dizi, her bölümünde yeni bir gizemi ve macerayı ele alır. Kasabanın çeşitli bölgelerinde gizli labirentler, zaman kapsülleri ve garip yaratıklar gibi birçok gizemli unsur bulunur. Dipper ve Mabel, bu gizemlerle başa çıkmak için birlikte çalışırken, aralarındaki bağları güçlendirirler.
+                                    
+                    "Esrarengiz Kasaba," mizahı, gizemi ve karakter gelişimini başarıyla bir araya getirir. İzleyicilere, dostluk, aile ve cesaret gibi temaları ön plana çıkarırken, aynı zamanda eğlenceli ve heyecan dolu bir maceraya da davet eder. Her bölüm, izleyicileri büyülerken, Gravity Falls'un gizemli dünyasına biraz daha derinlemesine dalmalarını sağlar.</p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="kralsakirbanner.jfif" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul4"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Kral Şakir"</span></section></a>
+                    Türk çizgi dizi dünyasının sevilen yapımlarından biridir. Şakir, adındaki genç bir lise öğrencisinin etrafında döner. Ancak, Şakir'in sıradan bir genç olmadığı açıktır; onun maceraları oldukça sıra dışı ve komiktir.
+
+                    Şakir'in başı genellikle etrafında dönen diğer karakterlerin (ailesi, arkadaşları ve hatta okuldaki öğretmenleri) tuhaflıkları ve karışıklıklarıyla belaya girer. Aynı zamanda Şakir'in elinde sihirli bir kol saati vardır ve bu saatin gücü, onu zaman ve mekanda çeşitli maceralara sürükler. Bu maceralar arasında zamanda yolculuklar, fantastik dünyalara girişler ve zamanla yarışmalar gibi birçok farklı konu bulunur.
+                    
+                    Şakir'in karakteri, izleyicilere gençlik dönemlerinde karşılaşılan zorluklarla başa çıkmayı, arkadaşlığın önemini ve aile ilişkilerinin değerini öğretir. Dizi, mizahı ve absürt olaylarıyla dikkat çekerken, izleyicilere olumlu mesajlar verir.
+                    
+                    "Kral Şakir," eğlenceli ve renkli animasyonuyla çocukları kendine çekerken, esprili diyalogları ve çeşitli maceralarıyla yetişkin izleyicileri de etkiler. Her bölüm, izleyicilere gülümsetirken aynı zamanda karakterler arasındaki ilişkilerin derinliğini ve önemini vurgular.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="teentitansbanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul5"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Teen Titans GO"</span></section></a>
+                    Genç süper kahramanların günlük yaşamlarını ve komik maceralarını konu alan bir çizgi dizidir. Robin, Starfire, Raven, Beast Boy ve Cyborg'dan oluşan Teen Titans, Titans Kulesi'nde bir araya gelir ve birlikte zaman geçirirler. Ancak, bu genç süper kahramanlar, dünyayı kurtarmak ve kötülüğe karşı savaşmak yerine, genellikle günlük sorunlarla başa çıkarlar ve sıradan aktiviteler yaparlar.
+
+                    Dizide, karakterler arasındaki eğlenceli etkileşimler ve komik olaylar öne çıkar. Robin, liderlik yapmaya çalışırken sıklıkla başarısız olur ve takım arkadaşları tarafından alay konusu olur. Starfire, dünyayı anlamaya çalışırken garip kavramlarla karşılaşır ve genellikle kafa karışıklığına düşer. Raven, sakin ve gizemli doğasıyla dikkat çekerken, Beast Boy ve Cyborg ise gençlik enerjileriyle doludur ve sık sık çılgın planlar yaparlar.
+
+                    Her bölüm, takımın birlikte yaşadığı günlük maceraları ve komik olayları ele alır. Titans Kulesi'nde video oyunları oynamak, yemek pişirmek, film izlemek veya sadece boş vakit geçirmek gibi basit aktiviteler, genellikle beklenmedik komplikasyonlarla dolu olur.
+
+                    "Teen Titans Go!", genç izleyicilere eğlenceli bir çizgi dizi deneyimi sunarken, aynı zamanda karakterler arasındaki dostluğun ve takım çalışmasının önemini vurgular. Mizahi tonu, renkli animasyonu ve çılgın karakterleriyle dikkat çeker ve her bölüm, izleyicilere gülme garantili bir hikaye sunar.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="cesurkorkakbanner.png" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul6"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Cesur Korkak Köpek"</span></section></a>
+                    İki tamamen farklı karakterin bir araya gelerek yaşadığı komik maceraları anlatan bir çizgi dizidir. Cesur, kendinden emin ve korkusuz bir kangurudur; Korkak ise çekingen, endişeli ve korkak bir tavşandır. İkisi, Muriel adındaki yaşlı bir kadın ve onun kaba kocası Eustace ile birlikte ortak bir evde yaşarlar.
+
+                    Her bölümde, Cesur ve Korkak, kasabanın dışında veya sıradan yaşamlarında karşılaştıkları çeşitli olaylarla başa çıkmak zorundadırlar. Eustace, genellikle onları işlerine karıştırır veya rahatlarına engel olur. Ancak, Cesur ve Korkak, birlikte çalışarak ve birbirlerine güvenerek her zorluğun üstesinden gelmeyi başarırlar.
+                                    
+                    Dizide, fantastik ve korkutucu yaratıklarla, hayaletlerle ve doğaüstü olaylarla dolu bir dünya bulunur. Cesur ve Korkak, bu tür tehlikelerle sıklıkla karşılaşır ve genellikle beklenmedik yollarla bunlarla başa çıkarlar. Ancak, her macerada, Cesur'un cesareti ve Korkak'ın zekası, onları zaferin kıyısına taşır.
+                                    
+                    "Cesur Korkak Köpek," mizahi tonu, renkli karakterleri ve absürt olaylarıyla dikkat çeker. Her bölüm, izleyicilere eğlenceli ve heyecan verici bir hikaye sunar, aynı zamanda Cesur ve Korkak'ın dostluğunun ve dayanışmasının önemini vurgular. Dizi, izleyicilere kahkaha dolu bir maceraya davet ederken, aynı zamanda cesaretin ve zekanın her şeyin üstesinden gelmede ne kadar önemli olduğunu da öğretir.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="keloğlanbanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul7"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Keloğlan"</span></section></a>
+                    Türk kültüründe köklü bir yere sahip olan bir halk hikayesinin modernize edilmiş versiyonunu temel alır. Ana karakter, genellikle adı belirtilmeyen bir gencin, sıra dışı maceralarını ve yaşadığı deneyimleri anlatır. Keloğlan genellikle cesur, zeki ve dürüst bir karakter olarak tasvir edilir, ancak aynı zamanda naif ve saf bir yapısı da vardır.
+
+                    Her bir hikaye, Keloğlan'ın karşısına çıkan çeşitli zorlukları aşmasını ve genellikle adaleti sağlamasını konu alır. Bu zorluklar arasında kötü kalpli devler, hilekar tüccarlar, büyülü yaratıklar ve haksızlığa uğramış kişiler bulunabilir. Keloğlan, bu zorluklarla karşılaşırken yaratıcılığını ve zekasını kullanarak, yardıma muhtaç olanlara destek olur ve adaleti sağlamak için mücadele eder.
+
+                    Dizi, geleneksel Türk halk hikayelerinin temel öğelerini korurken, modern bir dille anlatılır. Keloğlan'ın maceraları, izleyicilere hem eğlenceli hem de öğretici bir deneyim sunar. Dizi, dürüstlük, cesaret, dostluk ve adalet gibi evrensel değerleri vurgular ve genç izleyicilere önemli yaşam dersleri verir.
+
+                    "Keloğlan," Türk kültürünün zengin mirasını yansıtan ve izleyicilere hem eğlenceli hem de öğretici bir yolculuk sunan bir çizgi dizidir. Her bölüm, Keloğlan'ın maceraları aracılığıyla izleyicilere değerli yaşam dersleri verirken, aynı zamanda geleneksel halk hikayelerinin büyülü dünyasına bir pencere açar.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="tasdevribanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul8"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Taş Devri"</span></section></a>
+                    Bir grup taş devri insanının yaşamını ve maceralarını konu alan eğlenceli bir çizgi dizidir. Ana karakterler arasında Fred Flintstone, Wilma Flintstone, Barney Rubble ve Betty Rubble gibi renkli karakterler bulunur. Dizi, Bedrock adındaki hayali bir taş devri kasabasında geçer ve modern toplumun bazı öğeleri ile taş devri yaşam tarzının harmanlanmasını gösterir.
+
+                    Fred Flintstone, kasabanın yerel bir kırma işçisidir ve sık sık komşusu Barney Rubble ile maceralara atılır. Wilma ve Betty ise ev hanımlarıdır ve genellikle ev işleriyle uğraşırlar. Dizi, bu karakterlerin günlük yaşamlarında karşılaştıkları komik olayları, aile ilişkilerini ve arkadaşlıklarını ele alır.
+                                    
+                    "Taş Devri," taş devri insanlarının modern dünyaya benzer sorunlarla nasıl başa çıktığını mizahi bir dille anlatır. Arabalar yerine taşla yapılmış taşıt araçları, dinozorlar yerine evcil hayvanlar ve taş devri versiyonları modern teknoloji gibi unsurlar diziye renk katar. Ayrıca, Fred'in iş yerindeki maceralar, çeşitli komşularıyla olan etkileşimleri ve aile yaşamı, dizinin ana odak noktalarıdır.
+                                    
+                    Dizi, hem çocuklar hem de yetişkinler için eğlenceli ve eğitici bir deneyim sunar. "Taş Devri," aile değerlerini, dostluğu ve dayanışmayı ön plana çıkarırken, aynı zamanda mizahi bir dille taş devri yaşamının tuhaflıklarını ve güzelliklerini izleyicilere sunar. Her bölüm, izleyicilere eğlenceli ve öğretici bir hikaye sunarken, aynı zamanda taş devri döneminin hayalî dünyasına bir pencere açar.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="ninjaturtlesbanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul9"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Ninja Kaplumbağalar"</span></section></a>
+                    Dört mutasyona uğramış kaplumbağanın, Leonardo, Raphael, Donatello ve Michelangelo'nun New York City'deki suçla savaşlarına odaklanan bir çizgi dizidir. Bu dört kaplumbağa, yanlarında onları eğiten ve yönlendiren fare bilge Splinter ile birlikte, suçla savaşmak için eğitilmiş dövüş sanatçılarıdır. Her biri farklı kişilik özelliklerine sahip olan bu kaplumbağalar, bir araya gelerek Foot Clan ve diğer kötü güçlere karşı savaşırlar.
+
+                    Leonardo, liderlik yetenekleri ve disipliniyle tanınırken, Raphael sert ve asi bir tavıra sahiptir. Donatello, zekası ve teknoloji konusundaki ustalığı ile dikkat çekerken, Michelangelo ise espri anlayışı ve neşesiyle bilinir. Bu dört karakter, birlikte çalışarak çeşitli tehlikelere karşı mücadele ederken, bir yandan da arkadaşlık bağlarını güçlendirirler.
+
+                    Dizi, kaplumbağaların sık sık karşılaştıkları farklı düşmanlarla dolu heyecan verici maceralarını ele alır. Foot Clan'ın lideri Shredder, mutantlar, uzaylılar ve diğer tehlikeli varlıklar, kaplumbağaların karşılaştığı zorluklar arasındadır. Ancak, eğitimleri ve birlikte çalışma yetenekleri sayesinde, kaplumbağalar her zaman zafer kazanmayı başarır.
+
+                    "Ninja Kaplumbağalar," eğlenceli mizahı, heyecan dolu dövüş sahneleri ve karakterler arası dinamikleriyle izleyicileri kendine çeker. Dizi, aynı zamanda dostluk, dayanışma ve cesaret gibi önemli değerleri vurgular. Her bölüm, izleyicilere hem eğlenceli bir maceraya dalma fırsatı sunar hem de kaplumbağaların birlikte çalışmanın ve birbirlerine destek olmanın gücünü gösterir.
+                </p>
+            </div>
+
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="scoobybanner.jpg" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul10"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Scooby Doo"</span></section></a>
+                    Fred, Daphne, Velma, Shaggy ve sevimli köpekleri Scooby-Doo'dan oluşan genç bir grup, gizemleri çözmek için bir araya gelir. Onlar, "Gizem Çözme, Inc." olarak bilinen bir dedektif ekibidir. Her bölümde, bir dizi ürkütücü ve gizemli olayla karşılaşırlar ve bu olayları çözmek için bir araya gelirler.
+
+                    Fred, takımın lideri ve çoğu zaman gizemleri çözmede stratejik bir rol oynar. Daphne, zarif ve meraklı bir karakterdir ve genellikle tehlikeli durumların ortasına düşer. Velma, zeki ve analitik bir karakter olarak tanımlanır ve genellikle ipuçlarını keşfetmek ve bulmacaları çözmekten sorumludur. Shaggy, korkak ve yemek yeme tutkunu bir karakterdir ve Scooby-Doo ile birlikte maceralara atılır. Scooby-Doo ise, konuşabilen ve şakacı bir köpektir, takımın en iyi arkadaşı ve yardımcısıdır.
+
+                    Her bölümde, takım, hayaletler, canavarlar, hayalet gemileri ve lanetli evler gibi çeşitli gizemlerle karşılaşır. Bu gizemleri çözmek için ipuçlarını takip ederler, şüphelileri sorgularlar ve sonunda gizemi çözerler. Genellikle, gizemli olayların arkasında yatan gerçek bir dolandırıcılık veya kötü niyetli bir plan ortaya çıkar.
+
+                    "Scooby Doo," eğlenceli mizahı, gizemli hikayeleri ve renkli karakterleriyle dikkat çeker. Dizi, izleyicilere dostluk, cesaret ve birlikte çalışmanın önemini vurgularken, aynı zamanda heyecan verici bir maceraya davet eder. Her bölüm, izleyicilere gizemli bir dünyaya dalma fırsatı sunar ve Scooby-Doo ve ekibinin maceralarını takip etmelerini sağlar.
+                </p>
+            </div>
+
+<br>
+
+            <div id="resim">
+                <img style="border-radius:20px;
+            width:1000px;height:230px; float: left;" src="ben10banner.png" alt="">
+            </div>
+                
+            <div id="yazi">
+                <p style="padding-left: 20px;"><a href="hikayeler.html"><section id="modul11"><span style="font-weight: bold; font-size: italic; color: rgb(90, 0, 192);">"Ben 10"</span></section></a>
+                    Genç bir çocuk olan Ben Tennyson'ın, gizemli bir uzaylı cihaz olan Omnitrix'i bulmasıyla başlayan maceralarını konu alan bir çizgi dizidir. Omnitrix, sahibine çeşitli uzaylı formlara dönüşme yeteneği verir ve Ben, bu yeteneği kullanarak dünyayı kötü güçlerden korumak için savaşır.
+
+                    Ben, kuzeni Gwen ve Büyükbaba Max ile birlikte, Omnitrix'in gücünü ve sorumluluğunu öğrenirken, bir yandan da çeşitli tehlikelere karşı mücadele eder. Her bir uzaylı formunun kendine özgü yetenekleri ve güçleri vardır ve Ben, bu yetenekleri kullanarak düşmanlarla savaşırken, aynı zamanda insanları kurtarır ve dünyayı korur.
+
+                    Dizi, Ben'in karşılaştığı çeşitli düşmanlarla dolu heyecan verici maceralarını ele alır. Kötü niyetli uzaylılar, süper güçlü robotlar ve diğer tehlikeli varlıklar, Ben'in karşısına çıkan zorluklar arasındadır. Ancak, Ben, Omnitrix'in gücü sayesinde her seferinde zafer kazanır ve dünyayı korur.
+
+                    "Ben 10," dostluk, aile ve cesaret gibi temaları vurgularken, aynı zamanda eğlenceli bir maceraya davet eder. Ben'in karakter gelişimi ve Omnitrix'in gizemi, dizinin ana odak noktalarıdır. İzleyicilere, güçlerini doğru amaçlar için kullanmanın önemini ve sorumluluğunun farkına varma mesajı verirken, aynı zamanda renkli animasyonu ve heyecan verici dövüş sahneleriyle dikkat çeker. Her bölüm, izleyicilere yeni bir uzaylı formu keşfetme ve Ben'in maceralarına katılma fırsatı sunar.
+                </p>
+            </div>
+
+            
+        </div>
+
+
+        <div class="son">
+            <p style="margin-left:3%;">Bize ulaşmak için:&nbsp;&nbsp;&nbsp; (+90) 552 343 9441 &nbsp;&nbsp; &
+                &nbsp;&nbsp; (+90) 222 890 9441</p>
+        </div>
+</body>
+
+</html>

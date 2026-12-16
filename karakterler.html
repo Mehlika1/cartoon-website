@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon</title>
+
+    <style>
+        .son {
+            background-color: steelblue;
+            color: #fff;
+            padding: 1px 0 1px 0;
+            margin-top: 40px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        body {
+            background-color: rgb(148, 239, 255);
+            margin: 0;
+            padding: 0;
+        }
+
+        #menum {
+            padding: 0;
+            margin-top: -4px;
+            margin-left: 1px;
+        }
+
+        #menum ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #menum li {
+            float: left;
+            position: relative;
+            width: 475px;
+        }
+
+        #menum li ul {
+            display: none;
+            left: 0;
+            position: absolute;
+            top: 25px;
+        }
+
+        #menum ul li a {
+            background: rgb(166, 238, 57);
+            border-color: rgb(166, 238, 57);
+            border-style: solid;
+            border-width: 1px;
+            color: darkgreen;
+            display: block;
+            font: bold 12px Arial, Helvetica, Sans-serif;
+            margin: 0;
+            padding: 2px 3px;
+            text-decoration: none;
+            line-height: 40px;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        #menum ul li a:hover {
+            background-color: white;
+            color: green;
+        }
+
+        #menum li:hover ul {
+            display: block;
+            padding-top: 20px;
+        }
+
+        .galerimiz {
+            margin-top: 40px;
+        }
+
+        .gallery-container {
+            width: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: space-between;
+            max-width: 800px;
+            width: 1000px;
+            overflow: hidden;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            display: none;
+        }
+
+        .gallery img.active {
+            display: block;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .nav-button {
+            background-color: yellowgreen;
+            color: #fff;
+            padding: 10px 15px;
+            margin: 0 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-size: large;
+        }
+
+        .nav-button:hover {
+            background-color: white;
+            color:green;
+        }
+
+        .main-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background-color: rgb(148, 239, 255);
+            margin: 20px;
+            border-radius: 5px;
+            margin-top: 100px;
+            margin-left: 530px;
+            height:500px;
+            width:800px;
+            flex-direction: column;
+        }
+
+        
+    </style>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            let currentIndex = 0;
+            const images = document.querySelectorAll('.gallery img');
+
+            function showImage(index) {
+                images.forEach((img, i) => {
+                    if (i === index) {
+                        img.classList.add('active');
+                    } else {
+                        img.classList.remove('active');
+                    }
+                });
+            }
+
+            function nextImage() {
+                currentIndex++;
+                if (currentIndex >= images.length) {
+                    currentIndex = 0;
+                }
+                showImage(currentIndex);
+            }
+
+            function prevImage() {
+                currentIndex--;
+                if (currentIndex < 0) {
+                    currentIndex = images.length - 1;
+                }
+                showImage(currentIndex);
+            }
+
+            document.querySelector('.nav-button.prev').addEventListener('click', prevImage);
+            document.querySelector('.nav-button.next').addEventListener('click', nextImage);
+
+            showImage(currentIndex);
+        });
+    </script>
+</head>
+
+<body>
+    <img style="width:100%;height:255px;" src="banner.jpg">
+    <div id="menum">
+        <ul>
+            <li><a href="cartoon.html">Anasayfa</a></li>
+            <li><a href="cn.html">Kanallar</a></li>
+            <li><a href="#">Çizgi Filmler</a>
+                <ul>
+                    <li><a href="hikayeler.html">Hikayeler</a></li>
+                    <li><a href="karakterler.html">Karakterler</a></li>
+                
+                </ul>
+            </li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        </ul>
+    </div>
+
+
+    <div class="main-content">
+        <div class="gallery-container">
+            <div class="gallery">
+                <a href="regularkarakter.html"><img src="regular.jpg" alt="Regular Show" class="active"></a>
+                <a href="gumballkarakter.html"><img style="height: 320px;" src="darwin.jpg" alt="The Amazing World of Gumball"></a>
+                <a href="adventuretimekarakter.html"><img style="width: 800px;height: 320px;" src="finnvejake.jpg" alt="Adventure Time"></a>
+                <a href="gravitykarakter.html"><img src="gravityfalls.jpg" alt="Gravity Falls"></a>
+                <a href="kralkarakter.html"><img style="height: 300px;" src="kral.png" alt="King"></a>
+                <a href="titans.html"><img style="height: 300px;" src="teen.jpg" alt="Teen Titans Go"></a>
+                <a href="kopek.html"><img style="height: 300px;" src="cesurkorkak.jpg" alt="Brave and the Bold"></a>
+                <a href="keloglan.html"><img style="height: 320px;" src="keloğlan.jpg" alt="Keloğlan"></a>
+                <a href="tasdevrikarakter.html"><img src="cakmaktas.jpg" alt="Flintstones"></a>
+                <a href="kaplumbaga.html"><img src="turtle.png" alt="Ninja Turtles"></a>
+                <a href="scoobykarakter.html"><img src="velma.jpg" alt="Scooby Doo"></a>
+                <a href="ben10karakter.html"><img src="b.jpg" alt="Beyblade"></a>
+            </div>
+        </div>
+        <br><br>
+        <div class="nav-buttons">
+            <button class="nav-button prev">← Önceki</button>
+            <button class="nav-button next">Sonraki →</button>
+        </div>
+    </div>
+</body>
+
+</html>

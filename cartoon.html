@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon</title>
+
+    <style>
+        .son{
+            background-color: steelblue;
+            color:#fff;
+            padding: 1px 0 1px 0;
+            margin-top:40px;
+            position: relative;
+            bottom: 0;
+            width:100%;
+            text-align: center;
+            font-size: 22px;
+        }
+        body{
+            background-color:rgb(148, 239, 255);
+            margin: 0;
+            padding: 0;
+        }
+        #menum{
+            padding: 0;
+            margin-top: -4px;
+            margin-left: 1px;
+        }
+        #menum ul{
+            list-style:none; /* başındaki noktalar gitti */
+            padding:0;
+            margin:0;
+        }
+
+        #menum li{
+            float:left;
+            position: relative;
+            width:25%;
+        }
+
+        #menum li ul{
+            display:none;
+            left:0;
+            position: absolute;
+            top:25px;
+        }
+
+        #menum ul li a{
+            background:rgb(166, 238, 57);
+            border-color:rgb(166, 238, 57);
+            border-style: solid;
+            border-width: 1px;
+            color:darkgreen;
+            display:block;
+            font:bold 12px Arial,Helvetica,Sans-serif;
+            margin:0;
+            padding:2px 3px;
+            text-decoration: none;
+            line-height:40px;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        #menum ul li a:hover{
+            background-color: white;
+            color:green;
+        }
+
+        #menum li:hover ul{
+            display:block;
+            padding-top:20px;
+        }
+
+        #pikacu{
+            width:350px;
+            height: 80px;
+            margin-left:530px;
+            margin-top:100px;
+        }
+
+        #ortayer{
+            width:1020px;
+            height:400px;
+            margin-left:580px;
+            margin-top:35px;
+        
+        }
+
+        #resim{
+            float: left;
+            width:320px;
+            height:170px;
+            background-color: aliceblue;
+            border-radius: 20px;
+            margin:10px;
+        }
+
+        #duyuru{
+            background-color:white;
+            float: left;
+            width:300px;
+            height:1200px;
+            margin-left:50px;
+            margin-top:50px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <img style="width:100%;height:255px;" src="banner.jpg">
+    <div id="menum">
+        <ul>
+            <li><a href ="cartoon.html">Anasayfa</a></li>
+            <li><a href ="cn.html">Kanallar</a></li>
+            <li><a href ="#">Çizgi Filmler</a>
+            <ul>
+                <li><a href="hikayeler.html">Hikayeler</a></li>
+                <li><a href="karakterler.html">Karakterler</a></li>
+                
+            </ul></li>
+            <li><a href ="hakkimizda.html">Hakkımızda</a></li>
+        </ul>
+    </div>
+
+
+    <div id="duyuru">
+        <p style="padding-left:10px; font-size:30px; font-weight: bold;color:cornflowerblue">Çizgi film nedir?</p><br>
+        <p style="padding-left:10px;font-size:20px;margin-top:0px;word-spacing:7px;font-style: italic;">Çizgi film, iki boyutlu illüstrasyon görsel sanatının bir formudur. 
+        Çizgi film, çizilerek hazırlanan resimlerin, hareketsiz cisimlerin arka arkaya filme çekilmesiyle oluşan ve 
+        figürlerin hareket ettiği izlenimi veren canlandırılması ile hazırlanır.</p>
+            <br>
+        <p style="padding-left:10px; font-size:30px; font-weight: bold;color:cornflowerblue">Çizgi filmler bize <br>ne anlatıyor?</p><br>
+        <p style="padding-left:10px;font-size:20px;margin-top:0px;word-spacing:7px;font-style: italic;">Özellikle günümüzde belgesel niteliği taşıyan çizgi filmlerde çeşitli ülkeleri gezen
+        , oradaki kültürlerin ve hayvanların tanıtılmasını sağlayan aynı zamanda yardımlaşmayı,
+        paylaşmayı ve dostluğu anlatan çizgi filmler de mevcuttur.</p>
+            <br>
+        <p style="padding-left:10px; font-size:30px; font-weight: bold;color:cornflowerblue">Çizgi filmlerin faydaları nelerdir?</p><br>
+        <p style="padding-left:10px;font-size:20px;margin-top:0px;word-spacing:7px;font-style: italic;">Çizgi filmler dil becerilerini geliştirmeye ve ilerletmeye yardımcı olurken özellikle 
+        küçük yaştaki çocuklar için sayılar, renkler gibi kavramları öğrenmeyi de destekler. Duyguları, ilişkileri,
+        sosyalleşmeyi, paylaşma ve yardımlaşmayı geliştirerek çocuklara olumlu davranışlar kazandırabilirler.</p>
+    </div>
+
+    <div id="pikacu">
+        <img style="float:left;width:80px;" src="pikachu.png">
+        <h2 style="float:left;margin-left:10px;margin-top:29px;">Popüler Çizgi Filmler</h2> 
+    </div>
+    <div id="ortayer">
+        <div id="resim">
+            <a href="hikayeler.html"><img style="border-radius:20px;
+                width:330px;" src="regular.jpg" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul1"><img style="border-radius:20px;
+                width:320px; height:170px;" src="gumball.png" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul2"><img style="border-radius:20px;
+                width:320px;height:170px;" src="adventure.png" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul3">
+                <img style="border-radius:20px;
+                width:320px;height:170px;" src="gravity.jpg" alt=""></a> 
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul4">
+                <img style="border-radius:20px;
+                width:320px;height:170px;" src="kral.png" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul5"><img style="border-radius:20px;
+                width:320px;height:170px;" src="teen.jpg" alt=""></a>
+        </div>
+    </div>
+
+
+
+    <div id="pikacu">
+        <img style="float:left;width:80px;" src="pikachu.png">
+        <h2 style="float:left;margin-left:10px;margin-top:29px;">Eskimeyen Çizgi Filmler</h2> 
+    </div>
+    <div id="ortayer">
+        <div id="resim">
+            <a href="hikayeler.html#modul6">
+                <img style="border-radius:20px;
+                width:320px; height:170px;" src="cesurkorkak.jpg" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul7"><img style="border-radius:20px;
+                width:320px; height:170px;" src="keloğlan.jpg" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul8"><img style="border-radius:20px;
+                width:320px;height:170px;" src="cakmaktas.jpg" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul9"><img style="border-radius:20px;
+                width:320px;height:170px;" src="turtle.png" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul10"><img style="border-radius:20px;
+                width:320px;height:170px;" src="scooby.jpg" alt=""></a>
+        </div>
+
+        <div id="resim">
+            <a href="hikayeler.html#modul11"><img style="border-radius:20px;
+                width:320px;height:170px;" src="ben10.jpg" alt=""></a>
+        </div>
+    </div>
+
+    <div class="son">
+        <p style="margin-right: 16%;">Bize ulaşmak için:&nbsp;&nbsp;&nbsp; (+90) 552 343 9441 &nbsp;&nbsp; & &nbsp;&nbsp; (+90) 222 890 9441</p>
+    </div>
+</body>
+</html>
