@@ -34,3 +34,11 @@ This project represents my early experience in web development and demonstrates 
 ## Notes
 
 This repository contains the original version of the project. Some features require a local PHP and MySQL environment to run.
+
+## Screenshots
+
+### Homepage
+
+![Homepage - Top Section](screenshots/ana-sayfa.png)
+
+![Homepage - Bottom Section](screenshots/ana-sayfa-2.png)
