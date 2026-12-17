@@ -39,6 +39,6 @@ This repository contains the original version of the project. Some features requ
 
 ### Homepage
 
-![Homepage - Top Section](screenshots/ana-sayfa.png)
+![Homepage - Top Section](screenshots/ana_sayfa)
 
-![Homepage - Bottom Section](screenshots/ana-sayfa-2.png)
+![Homepage - Bottom Section](screenshots/ana_sayfa_2)
