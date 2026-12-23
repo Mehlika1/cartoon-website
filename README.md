@@ -42,3 +42,9 @@ This repository contains the original version of the project. Some features requ
 ![Homepage - Top Section](screenshots/ana_sayfa.png)
 
 ![Homepage - Bottom Section](screenshots/ana_sayfa_2.png)
+
+## Limitations
+
+- The website was designed primarily for a specific screen resolution. As a result, the layout may not display correctly on different screen sizes.
+- Responsive design has not been implemented.
+- Some features require a local PHP and MySQL environment to work properly.
